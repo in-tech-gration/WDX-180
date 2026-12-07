@@ -85,6 +85,15 @@ Now let's examine how to easily publish your site via GitHub Pages.
 
 To learn more, see [GitHub Pages Help](https://docs.github.com/en/pages/getting-started-with-github-pages){:target="_blank"} and/or [watch this video](https://www.youtube.com/watch?v=nERHeT53MIw&t=1146s){:target="_blank"} we've prepared for you.
 
+## Optional course exercise: open the published page as a new visitor
+
+Your website can look correct in your everyday browser even if a first-time visitor sees a different page.
+
+1. Copy the **public** HTTPS address of the site you published, not a `file://` address or `localhost`. To practise before your own site is ready, use the sample page from the previous section.
+2. Close any existing private windows, open a new private/incognito window, and paste the public address. Check that the title and heading are what you expected, the image loads, and the page has its expected styling.
+3. If you want to repeat the check from a separate Chrome environment without installing another browser, an optional example is the [Cloudbrowser guest browser sandbox](https://cloudbrowser.tv/browser-sandbox){:target="_blank"}. Start the temporary browser, paste the same public address, compare the page, and end the guest session. No account is needed for this exercise; availability can be limited.
+4. If the page fails, record the exact address and what appears, including any error. Do not enter credentials or private information in a shared test environment. This is a check of a public page in Chrome, not a test of every browser or device.
+
 ## Further reading
 
 - [What is a web server](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/Web_mechanics/What_is_a_web_server){:target="_blank"}
