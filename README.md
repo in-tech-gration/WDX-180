@@ -323,6 +323,7 @@ Our lovely contributors _(feel free to give them a follow/subscribe/like as a ge
 - [**PlethoraThemes**](https://plethorathemes.com/)
 - **Shariar Shakhawat**: [GitHub](https://github.com/Sha-Shak) / [Twitter](https://twitter.com/shahriartweets)
 - **Dimitris**: [GitHub](https://github.com/dimitriost1)
+- [https://github.com/igzit54](https://github.com/igzit54)
 
 ---
 
