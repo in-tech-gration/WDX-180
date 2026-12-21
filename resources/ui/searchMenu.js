@@ -1,6 +1,6 @@
 // Move the HTML of the search-menu here:
 
-function renderSearchMenu(data){
+function renderSearchMenu(data) {
 
   // console.log(data.resources);
 
@@ -56,12 +56,15 @@ function renderSearchMenu(data){
           <button class="search-button">Find Job</button>
         </div>
   `
-  
+
   // 2) Target the container element (that will host the 'html')
   const searchMenuEl = document.querySelector(".search-menu");
-  if(searchMenuEl) {
-  // 3) Insert the html into the container element:
-  searchMenuEl.innerHTML = html;
+
+  if (searchMenuEl) {
+
+    // 3) Insert the html into the container element:
+    // 🚧 TODO
+    // searchMenuEl.innerHTML = html;
 
   }
 }
